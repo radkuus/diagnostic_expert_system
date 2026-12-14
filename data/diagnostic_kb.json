@@ -1,0 +1,23 @@
+{
+  "name": "Usterki sprzętu komputerowego",
+  "goals": ["awaria_zasilacza", "uszkodzona_pamiec_ram", "przegrzewanie_procesora",
+            "awaria_karty_graficznej", "awaria_dysku", "uszkodzony_system_operacyjny"],
+  "rules": [
+    {"id": "R01", "conditions": ["brak_reakcji_na_wlacznik", "wentylatory_stoja"], "conclusion": "brak_zasilania"},
+    {"id": "R02", "conditions": ["brak_zasilania", "kabel_zasilajacy_podlaczony"], "conclusion": "awaria_zasilacza"},
+    {"id": "R03", "conditions": ["sygnaly_dzwiekowe_przy_starcie"], "conclusion": "blad_testu_post"},
+    {"id": "R04", "conditions": ["brak_obrazu", "wentylatory_pracuja"], "conclusion": "blad_testu_post"},
+    {"id": "R05", "conditions": ["losowe_restarty"], "conclusion": "niestabilna_praca"},
+    {"id": "R06", "conditions": ["niebieski_ekran"], "conclusion": "niestabilna_praca"},
+    {"id": "R07", "conditions": ["blad_testu_post", "bledy_testu_pamieci"], "conclusion": "problem_z_pamiecia"},
+    {"id": "R08", "conditions": ["niestabilna_praca", "bledy_testu_pamieci"], "conclusion": "problem_z_pamiecia"},
+    {"id": "R09", "conditions": ["problem_z_pamiecia"], "conclusion": "uszkodzona_pamiec_ram"},
+    {"id": "R10", "conditions": ["niestabilna_praca", "wysoka_temperatura_procesora"], "conclusion": "przegrzewanie_procesora"},
+    {"id": "R11", "conditions": ["blad_testu_post", "monitor_sprawny"], "conclusion": "awaria_karty_graficznej"},
+    {"id": "R12", "conditions": ["artefakty_na_ekranie"], "conclusion": "awaria_karty_graficznej"},
+    {"id": "R13", "conditions": ["komunikat_brak_dysku_rozruchowego"], "conclusion": "problem_z_rozruchem"},
+    {"id": "R14", "conditions": ["problem_z_rozruchem", "dysk_niewidoczny_w_bios"], "conclusion": "awaria_dysku"},
+    {"id": "R15", "conditions": ["problem_z_rozruchem", "stuki_z_dysku"], "conclusion": "awaria_dysku"},
+    {"id": "R16", "conditions": ["problem_z_rozruchem", "dysk_widoczny_w_bios"], "conclusion": "uszkodzony_system_operacyjny"}
+  ]
+}

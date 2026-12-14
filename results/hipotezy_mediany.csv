@@ -1,0 +1,15 @@
+preset,n_query,strategy,visited_rules_count,inference_steps
+many_goals,1,BC,6.0,7.0
+many_goals,1,FC,18.0,8.0
+many_goals,2,BC,11.0,13.0
+many_goals,2,FC,18.0,8.0
+many_goals,5,BC,23.5,26.0
+many_goals,5,FC,18.0,8.0
+many_goals,10,BC,41.0,45.0
+many_goals,10,FC,18.0,8.0
+many_goals,20,BC,77.0,77.5
+many_goals,20,FC,18.0,8.0
+many_goals,40,BC,128.0,122.0
+many_goals,40,FC,18.0,8.0
+many_goals,66,BC,172.5,159.5
+many_goals,66,FC,18.0,8.0
