@@ -12,11 +12,11 @@ Z katalogu głównego projektu (Python ≥ 3.11):
 
 ```text
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-pytest
+.venv/bin/activate          # Linux: source .venv\Scripts\activate
+python -m pip install -r requirements.txt
+python -m pytest
 python -m expert.benchmark
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 ## Architektura
